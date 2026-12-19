@@ -1,8 +1,8 @@
 {
   "schema_version": "flowsint-v1.0",
-  "timestamp": "2026-10-12 22:53:08",
+  "timestamp": "2026-12-19 03:15:09",
   "graph_summary": {
-    "total_nodes": 10,
+    "total_nodes": 9,
     "total_edges": 9,
     "clusters_identified": 3
   },
@@ -22,8 +22,8 @@
       "properties": {
         "security_score": 100,
         "risk_status": "INSTITUTIONAL_SAFE",
-        "liquidity_usd": 133836.14,
-        "contract_address": "E4Ap4icMLwKot8rkkTbq5JkS5kZxt5XCE3yfxbzYBjHx"
+        "liquidity_usd": 147206.35,
+        "contract_address": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump"
       }
     },
     {
@@ -35,12 +35,12 @@
       }
     },
     {
-      "id": "pool:2RmBs1KY",
+      "id": "pool:3M9sVgL4",
       "label": "Pool (solana)",
       "type": "LIQUIDITY_POOL",
       "properties": {
-        "address": "2RmBs1KYzkDuaRR4F8zU9rPR6KT16eCgJ9YS1c8XXZgQ",
-        "liquidity_usd": 133836.14
+        "address": "3M9sVgL4u6ATKaiExf3XhQqNfMB6ijvzk3meMcQaen1w",
+        "liquidity_usd": 147206.35
       }
     },
     {
@@ -50,25 +50,25 @@
       "properties": {
         "security_score": 100,
         "risk_status": "INSTITUTIONAL_SAFE",
-        "liquidity_usd": 1674930.95,
-        "contract_address": "0x0000000000000000000000000000000000000000"
+        "liquidity_usd": 1181292.08,
+        "contract_address": "0x2170Ed0880ac9A755fd29B2688956BD959F933F8"
       }
     },
     {
-      "id": "chain:ethereum",
-      "label": "ETHEREUM",
+      "id": "chain:bsc",
+      "label": "BSC",
       "type": "BLOCKCHAIN",
       "properties": {
         "layer": "L1/L2"
       }
     },
     {
-      "id": "pool:0x00b9ed",
-      "label": "Pool (ethereum)",
+      "id": "pool:0x9F599F",
+      "label": "Pool (bsc)",
       "type": "LIQUIDITY_POOL",
       "properties": {
-        "address": "0x00b9edc1583bf6ef09ff3a09f6c23ecb57fd7d0bb75625717ec81eed181e22d7",
-        "liquidity_usd": 1674930.95
+        "address": "0x9F599F3D64a9D99eA21e68127Bb6CE99f893DA61",
+        "liquidity_usd": 1181292.08
       }
     },
     {
@@ -76,27 +76,19 @@
       "label": "SOL",
       "type": "TOKEN",
       "properties": {
-        "security_score": 100,
-        "risk_status": "INSTITUTIONAL_SAFE",
-        "liquidity_usd": 631016.5,
-        "contract_address": "0x311935Cd80B76769bF2ecC9D8Ab7635b2139cf82"
+        "security_score": 70,
+        "risk_status": "CAUTION",
+        "liquidity_usd": 0,
+        "contract_address": "CnqY5KYYoyRsZ4rHj8Urv8af4eRVgGX2XFbothFSpump"
       }
     },
     {
-      "id": "chain:base",
-      "label": "BASE",
-      "type": "BLOCKCHAIN",
-      "properties": {
-        "layer": "L1/L2"
-      }
-    },
-    {
-      "id": "pool:0x1131DB",
-      "label": "Pool (base)",
+      "id": "pool:3qAxheaf",
+      "label": "Pool (solana)",
       "type": "LIQUIDITY_POOL",
       "properties": {
-        "address": "0x1131DB5977242a03eBeaD1aCD18F80A9A29e5922",
-        "liquidity_usd": 631016.5
+        "address": "3qAxheafMqGzkRG6ZAp3WU2MzNRKhT3tn2F3QUfVjM63",
+        "liquidity_usd": 0
       }
     }
   ],
@@ -106,7 +98,7 @@
       "target": "token:BTC",
       "relationship": "MONITORS",
       "properties": {
-        "last_scanned": "2026-10-12T22:53:08.947336"
+        "last_scanned": "2026-12-19T03:15:09.179733"
       }
     },
     {
@@ -117,10 +109,10 @@
     },
     {
       "source": "token:BTC",
-      "target": "pool:2RmBs1KY",
+      "target": "pool:3M9sVgL4",
       "relationship": "POOLED_IN",
       "properties": {
-        "volume_24h": 44881.07
+        "volume_24h": 12910.37
       }
     },
     {
@@ -128,21 +120,21 @@
       "target": "token:ETH",
       "relationship": "MONITORS",
       "properties": {
-        "last_scanned": "2026-10-12T22:53:08.947348"
+        "last_scanned": "2026-12-19T03:15:09.179744"
       }
     },
     {
       "source": "token:ETH",
-      "target": "chain:ethereum",
+      "target": "chain:bsc",
       "relationship": "DEPLOYED_ON",
       "properties": {}
     },
     {
       "source": "token:ETH",
-      "target": "pool:0x00b9ed",
+      "target": "pool:0x9F599F",
       "relationship": "POOLED_IN",
       "properties": {
-        "volume_24h": 2537650.75
+        "volume_24h": 12309839.44
       }
     },
     {
@@ -150,21 +142,21 @@
       "target": "token:SOL",
       "relationship": "MONITORS",
       "properties": {
-        "last_scanned": "2026-10-12T22:53:08.947354"
+        "last_scanned": "2026-12-19T03:15:09.179748"
       }
     },
     {
       "source": "token:SOL",
-      "target": "chain:base",
+      "target": "chain:solana",
       "relationship": "DEPLOYED_ON",
       "properties": {}
     },
     {
       "source": "token:SOL",
-      "target": "pool:0x1131DB",
+      "target": "pool:3qAxheaf",
       "relationship": "POOLED_IN",
       "properties": {
-        "volume_24h": 6000931.62
+        "volume_24h": 105993.92
       }
     }
   ]
